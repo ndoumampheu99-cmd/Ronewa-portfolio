@@ -2,15 +2,38 @@ body{
     background-color: aqua;
 }
 #p1{
-    color: goldenrod;
+    color: rgb(24, 17, 1);
     font-size: larger;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: chartreuse;
+    text-shadow: gainsboro;
 }
 #p2{
-    color: chocolate;
+    color: rgb(31, 14, 2);
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgba(153, 152, 168, 0.425);
 }
 #p3{
-    color: red;
+    color: rgb(17, 1, 1);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-transform: unset;
+    text-box-edge: inherit;
+    text-align: center;
 }
+#p4{
+    text-align: right;
+    text-decoration: underline;
+}
+.mam{
+    display: flex;
+    justify-content: center;
+}
+.kk{
+    text-align: center;
+}
+#r1{
+    text-align: center;
+    background-color: darkgoldenrod;
+}
+.tt{text-align: center;}
