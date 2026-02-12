@@ -1,0 +1,1 @@
+alert("Welcome to RONEWA NDOU website!")
